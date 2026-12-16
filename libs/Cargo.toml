@@ -34,7 +34,7 @@ heapless = "0.8"
 static_cell = "2.1"
 partition-manager = { git = "https://github.com/OpenDevicePartnership/embedded-services.git", tag = "v0.1.0", default-features = false }
 partition-manager-macros = { git = "https://github.com/OpenDevicePartnership/embedded-services.git", tag = "v0.1.0" }
-embassy-sync = "0.8.0"
+embassy-sync = "0.9.0"
 embassy-futures = "0.1.0"
 embassy-mcxa = { git = "https://github.com/embassy-rs/embassy", rev = "2b34c20e968bbb12baba58aded23b7c1061e444c", default-features = false }
 
